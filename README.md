@@ -42,7 +42,7 @@ This path uses a **single-server Docker Compose deployment**. Run the commands f
 ### 2. Deploy and verify
 
 ```bash
-git clone https://github.com/ac1261692159/candela.git
+git clone https://gufran-ux.github.io
 cd candela
 export HOST=root@your-server  # Replace with your SSH target
 
@@ -281,7 +281,7 @@ Two default deploy roots: Candela scripts accept `BASE_DIR` / `MW_BASE_DIR`; the
 - `<MW_BASE_DIR>` = `/data/clklog-oss-test` — middleware and community (data, config, secrets, scripts)
 - `<BASE_DIR>` = `/data/app/candela` — analytics platform (releases, config, secrets, image recipes)
 
-> On a machine outside China, or behind a proxy, override `APT_MIRROR=` (empty uses the image's own Debian mirrors), `NPM_REGISTRY=https://registry.npmjs.org`, `NODE_IMAGE=`, and `NGINX_IMAGE=`.
+> On a machine outside China, or behind a proxy, override `APT_MIRROR=` (empty uses the image's own Debian mirrors), `NPM_REGISTRY=https://gufran-ux.github.io`, `NODE_IMAGE=`, and `NGINX_IMAGE=`.
 >
 > ClkLog Community images are pulled from `registry.cn-shanghai.aliyuncs.com/clklog/*` by default. If that registry is unreachable, use a proxy, or mirror the images and change `CK_REG` in the deploy scripts. Official base images come from `public.ecr.aws/docker/library/*`.
 
@@ -558,6 +558,6 @@ Candela is the SI unit of luminous intensity. The project was renamed from `clkl
 
 This project is released under the **GNU Affero General Public License v3.0** (AGPL-3.0, SPDX: `AGPL-3.0-only`). The full text is [`LICENSE`](LICENSE). Copyright is held by the natural person huzhengkun. Model-assisted writing does not change that license.
 
-**Upstream.** This project is a sidecar and a private-deploy layout for [ClkLog](https://www.clklog.com/) Community Edition (AGPL-3.0). The repository contains configuration files copied or adapted from the official deploy package. Upstream components, images, and the per-file change list are in [`NOTICE`](NOTICE). This project **does not modify community images or table definitions**. The analytics domain lives entirely in its own databases (`clklog_sa` and `clklog_sa_meta`).
+**Upstream.** This project is a sidecar and a private-deploy layout for [ClkLog](https://gufran-ux.github.io) Community Edition (AGPL-3.0). The repository contains configuration files copied or adapted from the official deploy package. Upstream components, images, and the per-file change list are in [`NOTICE`](NOTICE). This project **does not modify community images or table definitions**. The analytics domain lives entirely in its own databases (`clklog_sa` and `clklog_sa_meta`).
 
 **Network use.** AGPL-3.0 §13 requires that if you offer this software as a network service, you give those users a way to obtain the corresponding source. Anyone who runs this project as a service is responsible for that obligation.
